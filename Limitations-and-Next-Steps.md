@@ -9,7 +9,7 @@
 
 ## Not implemented
 
-Pretraining from scratch, PPO, distributed DDP/FSDP training, a model serving endpoint, completion-only masking in the Qwen path, evaluation dashboards, automated checkpoint resume, CI GPU tests, production data lineage and audit controls.
+Pretraining from scratch, PPO, distributed DDP/FSDP training, a model serving endpoint, completion-only masking in the Qwen path, evaluation dashboards, automated checkpoint resume, CI GPU tests, production data lineage and audit controls. Pre-training will be introduced in the next iteration.
 
 ## Suggested enhancements (proposals, not current behavior)
 
