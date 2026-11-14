@@ -1,6 +1,6 @@
 # Pre-Training and Fine-Tuning — Engineering Wiki
 
-This Wiki documents the actual code in this repository: Qwen2.5-0.5B-Instruct LoRA fine-tuning, a separate pinned legacy SmolLM SFT → DPO workflow, and standalone ORPO. The project name is historical: **there is no base-model pre-training loop here**, no PPO, and no end-to-end production LLM service. Pre-training will be introduced in the next iteration.
+This Wiki documents the actual code in this repository: Qwen2.5-0.5B-Instruct LoRA fine-tuning, a separate pinned legacy SmolLM SFT → DPO workflow, and standalone ORPO. The project name is historical: **there is no base-model pre-training loop here**, no PPO, and no end-to-end production LLM service. Pre-training will be introduced in the next iteration with our own self-hosted or GPT-style small LLM that fits into consumer GPUs.
 
 ## Start here
 
