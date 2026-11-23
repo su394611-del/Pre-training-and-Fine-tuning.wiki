@@ -7,7 +7,7 @@ py -3.12 -m venv .venv-qwen
 .\.venv-qwen\Scripts\python.exe -m pip install --upgrade pip
 .\.venv-qwen\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv-qwen\Scripts\python.exe -m pip check
-.\.venv-qwen\Scripts\python.exe qwen_alien_romulus_finetune.py --validate-data
+.\.venv-qwen\Scripts\python.exe qwen_alien_romulus_finetune_fixed.py --validate-data
 ```
 
 ## Legacy TRL experiment (new venv; do not reuse Qwen env)

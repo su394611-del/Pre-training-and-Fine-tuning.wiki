@@ -35,7 +35,7 @@ flowchart TB
 
 | Boundary | Qwen LoRA | Legacy SFT/DPO/ORPO |
 |---|---|---|
-| Entry point | `qwen_alien_romulus_finetune.py` or Qwen notebook | `LLM_Training_Fixed_v2.py` or legacy notebook |
+| Entry point | `qwen_alien_romulus_finetune_fixed.py` or Qwen notebook | `LLM_Training_Fixed_v2.py` or legacy notebook |
 | Dependencies | Transformers 5.x, PEFT | Transformers 4.40, TRL 0.8.6, PEFT 0.10 |
 | Pretrained checkpoint | Qwen2.5-0.5B-Instruct | SmolLM-135M (Phi-2 optional) |
 | Dataset | JSONL, 49 Q&A records | 6 embedded SFT, 5 preference pairs |

@@ -12,4 +12,4 @@
 | Optimizer | Trainer default | AdamW Torch (paged AdamW for 4-bit) |
 | Output | `qwen_alien_romulus_finetuned/` | `llm_training_output/` |
 
-Use `python qwen_alien_romulus_finetune.py --help` or `python LLM_Training_Fixed_v2.py --help` for accepted CLI switches. The Qwen original `_fixed.py` script has hardcoded constants rather than the notebook-export CLI. Legacy `--quantize-4bit` requires compatible CUDA and bitsandbytes support.
+Use `python qwen_alien_romulus_finetune_fixed.py --help` or `python LLM_Training_Fixed_v2.py --help` for accepted CLI switches. Legacy `--quantize-4bit` requires compatible CUDA and bitsandbytes support.

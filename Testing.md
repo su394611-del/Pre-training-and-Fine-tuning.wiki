@@ -3,7 +3,7 @@
 ## Offline validation
 
 ```powershell
-python qwen_alien_romulus_finetune.py --validate-data
+python qwen_alien_romulus_finetune_fixed.py --validate-data
 python LLM_Training_Fixed_v2.py --mode validate
 python -m compileall -q .
 ```

@@ -8,7 +8,7 @@
 | CUDA unavailable / CPU wheel | Check `python -c "import torch; print(torch.__version__, torch.version.cuda, torch.cuda.is_available())"`; choose supported CUDA wheel. |
 | CUDA out of memory | Lower Qwen max length; reduce batch size; use a larger accelerator; use CPU only for a small demonstration. |
 | `ipykernel_launcher.py` unexpected arguments | Use notebook cells and `main([...])`; do not pass kernel args to CLI parser. |
-| Cannot execute `publish-wiki.ps1` | Use `scripts\publish-wiki.cmd`, which starts a **single process** with a local execution-policy override. |
+| Wiki editing | Follow [[Publishing to GitHub|Publishing-to-GitHub]] to edit or clone the separate Wiki. |
 | Git clone of `.wiki.git` fails | Enable Wiki and create first `Home` page on GitHub; check URL and write permissions. |
 | PowerShell `$HOME` is read-only | Provided script uses `$homePagePath` and does not assign `$HOME` or `$home`. |
 

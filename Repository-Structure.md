@@ -1,23 +1,17 @@
 # Repository Map
 
 ```text
-Pre-Training-and-Fine-Tuning/
+Pre-training-and-Fine-tuning/
 ├── README.md
-├── qwen_alien_romulus_finetune.py        # exported runnable code from notebook
-├── qwen_alien_romulus_finetune_fixed.py  # original source, unchanged
-├── Qwen_Alien_Romulus_Fine_Tuning.ipynb # original notebook
-├── LLM_Training_Fixed_v2.py             # legacy SFT/DPO/ORPO
+├── qwen_alien_romulus_finetune_fixed.py  # Qwen LoRA CLI and offline data validation
+├── qwen_Alien_Romulus_Fine_Tuning.ipynb # Qwen notebook
+├── LLM_Training_Fixed_v2.py             # Legacy SFT/DPO/ORPO
 ├── LLM_Training_Fixed_v2.ipynb
-├── requirements.txt                     # copied from uploaded 'requirements .txt'
+├── requirements.txt
 ├── requirements_legacy_llm_v2.txt
 ├── data/alien_romulus_qa.jsonl
-├── original_sources/
-│   ├── data.zip
-│   ├── requirements .txt
-│   └── README_uploaded.md
-├── wiki/                                 # Wiki Markdown pages
-├── diagrams/                             # Mermaid .mmd sources
-└── scripts/                              # Wiki publishing tools
+├── data.zip
+└── docs/                               # GitHub Pages source
 ```
 
-**Provenance:** Original Python and notebook files were preserved. A clean `qwen_alien_romulus_finetune.py` was exported from the existing Qwen notebook's Python definitions; the original script remains under its uploaded name. The original README was inaccurate about filenames and was moved to `original_sources/` for reference. The original dataset archive is preserved without silently publishing its unrelated corpora as training inputs.
+The Qwen workflow reads the normalized JSONL file. The legacy workflow uses examples embedded in its script. See [[Datasets and Validation|Datasets-and-Validation]] for the data layout and [[Publishing to GitHub|Publishing-to-GitHub]] for editing this Wiki.

@@ -1,6 +1,6 @@
 # Qwen2.5 LoRA Fine-Tuning
 
-**Source:** `qwen_alien_romulus_finetune.py` exported from the self-contained Qwen notebook, plus unchanged original `qwen_alien_romulus_finetune_fixed.py`.
+**Source:** `qwen_alien_romulus_finetune_fixed.py` and the companion `qwen_Alien_Romulus_Fine_Tuning.ipynb` notebook.
 
 **Base checkpoint:** `Qwen/Qwen2.5-0.5B-Instruct` (pretrained). **Training set:** 49 normalized `instruction`/`output` pairs on *Alien: Romulus*.
 
